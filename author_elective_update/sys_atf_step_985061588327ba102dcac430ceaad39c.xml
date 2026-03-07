@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="DELETE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from display_value="Record Validation">fabfd9d48327ba102dcac430ceaad31c</copied_from>
+        <description>Validate record from table 'x_58872_needit_needit' matches the following condition:
+Requested for = {{Step 1: Create a User.User}}
+and Requested for email = {{Step 1: Create a User.User.Email}}
+and Request type = Legal
+and What needed = Legal 1
+and When needed != </description>
+        <display_name>Record Validation</display_name>
+        <inputs/>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>3</order>
+        <step_config display_value="Record Validation">1f39a288df60220062fe6c7a4df2639d</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-06 18:20:11</sys_created_on>
+        <sys_id>985061588327ba102dcac430ceaad39c</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Record Validation</sys_name>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name>sys_atf_step_985061588327ba102dcac430ceaad39c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-06 19:17:52</sys_updated_on>
+        <table>x_58872_needit_needit</table>
+        <test display_value="When needed - Today">145061588327ba102dcac430ceaad306</test>
+        <timeout/>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="DELETE" query="document_key=985061588327ba102dcac430ceaad39c"/>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>985061588327ba102dcac430ceaad39c</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-06 18:20:11</sys_created_on>
+        <sys_id>185061588327ba102dcac430ceaad3a0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-06 18:20:11</sys_updated_on>
+        <value>x_58872_needit_needit</value>
+        <variable display_value="Table">6aad5a575360220002c6435723dc34b0</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>985061588327ba102dcac430ceaad39c</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-06 18:20:11</sys_created_on>
+        <sys_id>585061588327ba102dcac430ceaad39f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-06 18:20:11</sys_updated_on>
+        <value>record_validated</value>
+        <variable display_value="Assert type">67400008676003007ba405225685efa4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>985061588327ba102dcac430ceaad39c</document_key>
+        <order>300</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-06 18:20:11</sys_created_on>
+        <sys_id>5c5061588327ba102dcac430ceaad3a0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-06 18:20:11</sys_updated_on>
+        <value>u_requested_for={{step['505061588327ba102dcac430ceaad30d'].user}}^u_requested_for_email={{step['505061588327ba102dcac430ceaad30d'].user.email}}^u_request_type=legal^u_what_needed=legal1^u_when_neededISNOTEMPTY^EQ</value>
+        <variable display_value="Field values">ff6e125353a0220002c6435723dc3442</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>985061588327ba102dcac430ceaad39c</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-06 18:20:11</sys_created_on>
+        <sys_id>9c5061588327ba102dcac430ceaad39f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-06 18:20:11</sys_updated_on>
+        <value/>
+        <variable display_value="Record">52ed1e5b5360220002c6435723dc3421</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>985061588327ba102dcac430ceaad39c</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-06 18:20:11</sys_created_on>
+        <sys_id>d05061588327ba102dcac430ceaad3a0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-06 18:20:11</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Enforce security">cbddfa135320220002c6435723dc3415</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="DELETE" query="id=985061588327ba102dcac430ceaad39c"/>
+    <sys_element_mapping action="DELETE">
+        <field>field_values</field>
+        <id>985061588327ba102dcac430ceaad39c</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-06 18:20:11</sys_created_on>
+        <sys_id>585061588327ba102dcac430ceaad3a1</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-06 18:20:11</sys_updated_on>
+        <table>var__m_atf_input_variable_1f39a288df60220062fe6c7a4df2639d</table>
+        <value>u_requested_for={{step['505061588327ba102dcac430ceaad30d'].user}}^u_requested_for_email={{step['505061588327ba102dcac430ceaad30d'].user.email}}^u_request_type=legal^u_what_needed=legal1^u_when_neededISNOTEMPTY^EQ</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="DELETE">
+        <field>record_id</field>
+        <id>985061588327ba102dcac430ceaad39c</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-06 18:20:11</sys_created_on>
+        <sys_id>145061588327ba102dcac430ceaad3a1</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-06 18:20:11</sys_updated_on>
+        <table>var__m_atf_input_variable_1f39a288df60220062fe6c7a4df2639d</table>
+        <value>{{step['d85061588327ba102dcac430ceaad357'].record_id}}</value>
+    </sys_element_mapping>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</application>
+        <file_path/>
+        <instance_id>299cffdcffd1e658c812f8e4fc4fd940</instance_id>
+        <instance_name>dev339841</instance_name>
+        <name>sys_atf_step_985061588327ba102dcac430ceaad39c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step"><sys_atf_step action="INSERT_OR_UPDATE"><active>true</active><callable_outputs/><copied_from display_value="Record Validation">fabfd9d48327ba102dcac430ceaad31c</copied_from><description>Validate record from table 'x_58872_needit_needit' matches the following condition:
+Requested for = {{Step 1: Create a User.User}}
+and Requested for email = {{Step 1: Create a User.User.Email}}
+and Request type = Legal
+and What needed = Legal 1
+and When needed != </description><display_name>Record Validation</display_name><inputs/><inputs/><mugshots_cache_json/><notes/><order>3</order><step_config display_value="Record Validation">1f39a288df60220062fe6c7a4df2639d</step_config><sys_class_name>sys_atf_step</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-06 18:20:11</sys_created_on><sys_id>985061588327ba102dcac430ceaad39c</sys_id><sys_mod_count>2</sys_mod_count><sys_name>Record Validation</sys_name><sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package><sys_policy/><sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope><sys_update_name>sys_atf_step_985061588327ba102dcac430ceaad39c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-06 19:17:52</sys_updated_on><table>x_58872_needit_needit</table><test display_value="When needed - Today">145061588327ba102dcac430ceaad306</test><timeout/><warning_message/></sys_atf_step><sys_variable_value action="delete_multiple" query="document_key=985061588327ba102dcac430ceaad39c"/><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>985061588327ba102dcac430ceaad39c</document_key><order>100</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-06 18:20:11</sys_created_on><sys_id>185061588327ba102dcac430ceaad3a0</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-06 18:20:11</sys_updated_on><value>x_58872_needit_needit</value><variable display_value="Table">6aad5a575360220002c6435723dc34b0</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>985061588327ba102dcac430ceaad39c</document_key><order>100</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-06 18:20:11</sys_created_on><sys_id>585061588327ba102dcac430ceaad39f</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-06 18:20:11</sys_updated_on><value>record_validated</value><variable display_value="Assert type">67400008676003007ba405225685efa4</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>985061588327ba102dcac430ceaad39c</document_key><order>300</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-06 18:20:11</sys_created_on><sys_id>5c5061588327ba102dcac430ceaad3a0</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-06 18:20:11</sys_updated_on><value>u_requested_for={{step['505061588327ba102dcac430ceaad30d'].user}}^u_requested_for_email={{step['505061588327ba102dcac430ceaad30d'].user.email}}^u_request_type=legal^u_what_needed=legal1^u_when_neededISNOTEMPTY^EQ</value><variable display_value="Field values">ff6e125353a0220002c6435723dc3442</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>985061588327ba102dcac430ceaad39c</document_key><order>200</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-06 18:20:11</sys_created_on><sys_id>9c5061588327ba102dcac430ceaad39f</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-06 18:20:11</sys_updated_on><value/><variable display_value="Record">52ed1e5b5360220002c6435723dc3421</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>985061588327ba102dcac430ceaad39c</document_key><order>10</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-06 18:20:11</sys_created_on><sys_id>d05061588327ba102dcac430ceaad3a0</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-06 18:20:11</sys_updated_on><value>1</value><variable display_value="Enforce security">cbddfa135320220002c6435723dc3415</variable></sys_variable_value><sys_element_mapping action="delete_multiple" query="id=985061588327ba102dcac430ceaad39c"/><sys_element_mapping action="INSERT_OR_UPDATE"><field>field_values</field><id>985061588327ba102dcac430ceaad39c</id><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-06 18:20:11</sys_created_on><sys_id>585061588327ba102dcac430ceaad3a1</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-06 18:20:11</sys_updated_on><table>var__m_atf_input_variable_1f39a288df60220062fe6c7a4df2639d</table><value>u_requested_for={{step['505061588327ba102dcac430ceaad30d'].user}}^u_requested_for_email={{step['505061588327ba102dcac430ceaad30d'].user.email}}^u_request_type=legal^u_what_needed=legal1^u_when_neededISNOTEMPTY^EQ</value></sys_element_mapping><sys_element_mapping action="INSERT_OR_UPDATE"><field>record_id</field><id>985061588327ba102dcac430ceaad39c</id><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-06 18:20:11</sys_created_on><sys_id>145061588327ba102dcac430ceaad3a1</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-06 18:20:11</sys_updated_on><table>var__m_atf_input_variable_1f39a288df60220062fe6c7a4df2639d</table><value>{{step['d85061588327ba102dcac430ceaad357'].record_id}}</value></sys_element_mapping></record_update>]]></payload>
+        <payload_hash>1070711876</payload_hash>
+        <record_name>Record Validation</record_name>
+        <reverted_from/>
+        <source>e237919483e3ba102dcac430ceaad3f9</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-06 19:17:52</sys_created_on>
+        <sys_id>d18da1d083a7ba102dcac430ceaad377</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19cc495b87f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-06 19:17:52</sys_updated_on>
+        <type>Test Step</type>
+        <update_guid>118da1d02da7ba100feaef83253c6b76</update_guid>
+        <update_guid_history>118da1d02da7ba100feaef83253c6b76:1070711876,98506158da27ba10a7ff6bc628d186ae:-1184236602,985061586027ba10efff6f8c59f8d2a4:-1456251000</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-06 19:17:52</sys_created_on>
+        <sys_db_object display_value="" name="sys_atf_step">sys_atf_step</sys_db_object>
+        <sys_id>072d2667db5e453c9790efe02ee8b124</sys_id>
+        <sys_metadata>985061588327ba102dcac430ceaad39c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Record Validation</sys_name>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_scope_delete display_value="">94872a8897db403e8ee69a431de2fca4</sys_scope_delete>
+        <sys_update_name>sys_atf_step_985061588327ba102dcac430ceaad39c</sys_update_name>
+        <sys_update_version display_value="sys_atf_step_985061588327ba102dcac430ceaad39c">d18da1d083a7ba102dcac430ceaad377</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-06 19:17:52</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
